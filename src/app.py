@@ -65,3 +65,5 @@ def signup_for_activity(activity_name: str, email: str):
     # Add student
     activity["participants"].append(email)
     return {"message": f"Signed up {email} for {activity_name}"}
+@workspace Students are able to register twice for an activity.
+Where could this bug be coming from?
