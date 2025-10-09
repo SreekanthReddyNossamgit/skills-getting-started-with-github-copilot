@@ -100,22 +100,22 @@
           const card = document.createElement("div");
           card.className = "activity-card";
           card.innerHTML = `
-          <h2>${name}</h2>
-          <p><strong>Description:</strong> ${info.description}</p>
-          <p><strong>Schedule:</strong> ${info.schedule}</p>
-          <p><strong>Max Participants:</strong> ${info.max_participants}</p>
-          <div class="participants-section">
-            <h4>Participants</h4>
-            <ul class="participants-list">
-              ${
-                info.participants.length
-                  ? info.participants.map((email) => `<li>${email}</li>`).join("")
-                  : '<li><em>No participants yet.</em></li>'
-              }
-            </ul>
-          </div>
-          <!-- ...existing signup form/button code... -->
-        `;
+            <h2>${name}</h2>
+            <p><strong>Description:</strong> ${info.description}</p>
+            <p><strong>Schedule:</strong> ${info.schedule}</p>
+            <p><strong>Max Participants:</strong> ${info.max_participants}</p>
+            <div class="participants-section">
+              <h4>Participants</h4>
+              <ul class="participants-list">
+                ${
+                  info.participants.length
+                    ? info.participants.map(email => `<li><strong>Email:</strong> ${email}</li>`).join("")
+                    : '<li><em>No participants yet.</em></li>'
+                }
+              </ul>
+            </div>
+            <!-- ...existing signup form/button code... -->
+          `;
           // ...existing code for signup form/button...
           container.appendChild(card);
         });
